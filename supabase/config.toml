@@ -1,0 +1,12 @@
+project_id = "jeu-mobile-salles"
+
+[auth]
+enabled = true
+enable_anonymous_sign_ins = true
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+[realtime]
+enabled = true
